@@ -23,8 +23,6 @@ This document outlines the process of analyzing perfume buyers and product data,
 
 <img width="982" alt="스크린샷 2023-12-04 오후 9 37 12" src="https://github.com/Park-JuH/MachineLearningTermProject/assets/83206160/26781a6f-c867-4d85-99f7-9b2d3a02cca0">
 
-<img width="984" alt="스크린샷 2023-12-04 오후 9 37 25" src="https://github.com/Park-JuH/MachineLearningTermProject/assets/83206160/f58eb5ff-f638-4550-931f-8817047233b3">
-
 
 ### 2. Data Preprocessing
 Removing Missing Values: Rows with missing values are removed using the .dropna() method.
